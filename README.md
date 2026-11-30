@@ -9,6 +9,7 @@ download and run.
 | --- | --- | --- | --- |
 | **Bloom** | A flower blooms, then blows away | [bloom3d.py](bloom/bloom3d.py) | [Watch](bloom/bloom3d.mp4) |
 | **Butterfly** | A chrysalis cracks open and a butterfly flies out | [butterfly.py](butterfly/butterfly.py) | [Watch](butterfly/butterfly.mp4) |
+| **Christmas tree** | A tree grows in the snow, gets decorated, then blows away | [tree.py](tree/tree.py) | [Watch](tree/tree.mp4) |
 
 ## Want to make your own? Get the Code Art Pack
 
@@ -18,7 +19,7 @@ download and run.
 
 | | Free, here | Code Art Pack |
 | --- | :---: | :---: |
-| Bloom and Butterfly | Yes | Yes |
+| Bloom, Butterfly and Christmas tree | Yes | Yes |
 | Jellyfish, Galaxy, Heart, Planet, DNA and Koi | | Yes |
 | Interactive notebook with live demos | | Yes |
 | Builder that writes a Python file from your choices | | Yes |
@@ -36,6 +37,7 @@ You can post, monetize and sell the videos you make with the pack. You need Pyth
     pip install -r requirements.txt
     python bloom/bloom3d.py
     python butterfly/butterfly.py
+    python tree/tree.py
 
 Space restarts, Esc quits. Uses Consolas on Windows, Menlo on Mac and DejaVu Sans Mono or
 Liberation Mono on Linux, so the look varies a little between systems.
@@ -49,6 +51,9 @@ Add `--record` to save the frames, then turn them into a video:
 
     python butterfly/butterfly.py --record
     ffmpeg -framerate 30 -i frames/f_%04d.png -c:v libx264 -pix_fmt yuv420p butterfly.mp4
+
+    python tree/tree.py --record
+    ffmpeg -framerate 30 -i frames/f_%04d.png -c:v libx264 -pix_fmt yuv420p tree.mp4
 
 ## License
 
